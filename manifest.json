@@ -1,5 +1,8 @@
 {
-  "version": 4,
-  "url": "https://raw.githubusercontent.com/rxcid/sample-detect-catalog/catalog-v4/samples.sqlite",
-  "sha256": "16652633054d11025ef2b5663458c7bbcac7c4dcb6395fc1fbf1af4be58f4133"
+  "version": 14,
+  "url": "https://github.com/rxcid/sinc-catalog/releases/download/catalog-v14/samples.sqlite",
+  "sha256": "715e7846fca868ea31752630d1f97ffedb0b0a3c852ad5bb0d086c90329117d9",
+  "deflateUrl": "https://github.com/rxcid/sinc-catalog/releases/download/catalog-v14/samples.sqlite.deflate",
+  "deflateSha256": "f4707a97146184c62b8f82297d234101604107320418e4468ff149066149d7b3",
+  "deflateBytes": 27935417
 }
